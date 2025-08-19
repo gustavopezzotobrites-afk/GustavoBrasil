@@ -1,0 +1,94 @@
+body {
+    color: white;
+    background: #001f3f; /* azul escuro */
+    margin: 0;
+    font-family: "Chakra Petch", sans-serif;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: solid 4px #f1c40f; /* amarelo */
+    padding: 20px;
+    background: #006400; /* verde */
+    color: #f1c40f;
+}
+
+header .logo {
+    height: 60px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Chamada principal */
+.chamada {
+    background: #0044cc; /* azul */
+    padding: 60px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.chamada-texto h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.chamada-texto p {
+    font-size: 18px;
+}
+
+/* vídeo responsivo */
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16/9;
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* Categoria */
+.categoria {
+    padding: 40px 20px;
+}
+
+.categoria h2 {
+    color: #f1c40f;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding-bottom: 10px;
+}
+
+.categoria-videos img {
+    opacity: 0.6;
+    height: 180px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.categoria-videos img:hover {
+    opacity: 1;
+    border: 3px solid #f1c40f;
+    transform: scale(1.05);
+}
+
